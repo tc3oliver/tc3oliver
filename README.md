@@ -102,7 +102,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 ## All upstream pull requests
 
 <!-- OSS-AUTO:START -->
-53 pull requests to projects I don't maintain: 40 merged · 13 open.
+57 pull requests to projects I don't maintain: 42 merged · 15 open.
 
 **Apple coremltools** (1 open)
 
@@ -112,7 +112,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 
 - ✓ [#4615](https://github.com/ml-explore/mlx/pull/4615) Fix lost rank output in the distributed launcher
 
-**oMLX** (7 merged · 2 open)
+**oMLX** (7 merged · 6 open)
 
 - ✓ [#4822](https://github.com/jundot/omlx/pull/4822) fix(unlimited-ocr): don't add a second &lt;image&gt; to a prompt that has one
 - ✓ [#4035](https://github.com/jundot/omlx/pull/4035) fix(scheduler): clear SpecPrefill state after failures and cache rejects
@@ -121,11 +121,17 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [#3840](https://github.com/jundot/omlx/pull/3840) fix(specprefill): derive draft cache position from attention layers
 - ✓ [#3746](https://github.com/jundot/omlx/pull/3746) fix(ane): avoid impossible sequence-length guidance below the ANE minimum
 - ✓ [#3664](https://github.com/jundot/omlx/pull/3664) fix(responses): route namespace tool groups through to the model and back
+- ○ [#6013](https://github.com/jundot/omlx/pull/6013) fix(admin): reject model load while unload is pending
+- ○ [#6000](https://github.com/jundot/omlx/pull/6000) fix(oq): pin Qwen4 hyper-connection projections to a fused-kernel width
+- ○ [#5998](https://github.com/jundot/omlx/pull/5998) perf(qwen35-moe): fused one-token and verify-window experts for grouped oQh
+- ○ [#5930](https://github.com/jundot/omlx/pull/5930) fix(oq): pass trust\_remote\_code to the streamed oQe refine tokenizer load
 - ○ [#4461](https://github.com/jundot/omlx/pull/4461) fix(specprefill): keep manual\_rope output in the input dtype
 - ○ [#3756](https://github.com/jundot/omlx/pull/3756) fix(specprefill): preserve the full static system/tool prefix
 
-**Other projects** (32 merged · 10 open)
+**Other projects** (34 merged · 8 open)
 
+- ✓ [vllm-project/vllm#66485](https://github.com/vllm-project/vllm/pull/66485) \[ROCm\]\[Perf\] Use 64 split-KV segments for small decode batches on gfx942
+- ✓ [vllm-project/vllm#66484](https://github.com/vllm-project/vllm/pull/66484) \[ROCm\]\[Perf\] Tune MXFP4 MoE tiles on gfx942
 - ✓ [vllm-project/vllm#64662](https://github.com/vllm-project/vllm/pull/64662) \[ROCm\]\[Perf\] Add MI325X TP4 FP8 fused MoE config for Qwen3.8-Flash-Next
 - ✓ [aethai/ro3emu-server#422](https://github.com/aethai/ro3emu-server/pull/422) Add a Traditional Chinese text language (--lang zh-TW)
 - ✓ [vllm-project/vllm#62589](https://github.com/vllm-project/vllm/pull/62589) \[ROCm\]\[Perf\]\[Qwen4Exp\] Tile QSA indexer scoring and skip invisible columns
@@ -158,8 +164,6 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [eiei114/pi-model-fallback#64](https://github.com/eiei114/pi-model-fallback/pull/64) fix(error-status): parse "Error: &lt;status&gt;" with no colon after the status
 - ✓ [DrJuChunKoO/TransPal-gemini-transcriber#1](https://github.com/DrJuChunKoO/TransPal-gemini-transcriber/pull/1) feat: add resume-from-interruption support for long audio transcriptions
 - ✓ [Baseflow/screenrecorder#9](https://github.com/Baseflow/screenrecorder/pull/9) fix: fix the black background
-- ○ [vllm-project/vllm#66485](https://github.com/vllm-project/vllm/pull/66485) \[ROCm\]\[Perf\] Use 64 split-KV segments for small decode batches on gfx942
-- ○ [vllm-project/vllm#66484](https://github.com/vllm-project/vllm/pull/66484) \[ROCm\]\[Perf\] Tune MXFP4 MoE tiles on gfx942
 - ○ [vllm-project/vllm#63746](https://github.com/vllm-project/vllm/pull/63746) \[Perf\]\[Attention\] Larger prefill Q tile for Triton unified attention on sm80/sm89
 - ○ [Neywa-Labs/mlx-vlm#2596](https://github.com/Neywa-Labs/mlx-vlm/pull/2596) Compile Flint expert routing
 - ○ [ml-explore/mlx-lm#2006](https://github.com/ml-explore/mlx-lm/pull/2006) Skip fully masked key tiles in Flint sliding-window prefill
