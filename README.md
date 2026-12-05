@@ -60,10 +60,15 @@ it detects the slow state. Median GPU result return on an M4 Max went from 4–9
 [PyPI](https://pypi.org/project/laya-apple/)
 
 **[llm-inference-systems](https://github.com/tc3oliver/llm-inference-systems)**: experiments on
-what inference optimizations cost later requests: a sparse prefill that stops the reusable prefix
-growing, speculative decoding where verify cost matters more than acceptance rate, and rebuilding
-the reusable state in the background.
+what inference optimizations cost later requests, and on what actually limits decode. For
+Qwen4-35B-A3B on Apple silicon, holding the hyper-connection projections (0.6% of the weights)
+at 8-bit kept them on oMLX's fused kernels and made a 3.5-bit build decode 16.1–18.9% faster
+(MTP off); a fused routed-decode path made the Hadamard-rotated 4-bit build 8.8–10.9% faster
+(MTP off). Both are proposed upstream as oMLX #6000 and #5998. Earlier threads: a sparse
+prefill that stops the reusable prefix growing, and speculative decoding where verify cost
+matters more than acceptance rate.
 [Case study](https://meowcoder.com/en/work/llm-inference-systems/) ·
+[Qwen4 notes](https://github.com/tc3oliver/llm-inference-systems/tree/main/research-threads/qwen4-mac) ·
 [Engineering notes](https://github.com/tc3oliver/llm-inference-systems/blob/main/ENGINEERING.md)
 
 **[Embed2ASR](https://github.com/tc3oliver/embed2asr)**: a small reader trained on a frozen
@@ -78,7 +83,7 @@ LoRA on the encoder, a larger reader and streaming.
 the agent loop and tools; PiShip adds OIDC login, short-lived credentials for an internal LLM
 gateway, policy, MCP rules and a sandbox. If a required sandbox can't start, the command doesn't
 run. Pre-release; every release archive is attested and built twice to check that the
-payloads match. TypeScript.
+payloads match. Written in TypeScript.
 [Status](https://github.com/tc3oliver/piship/blob/main/docs/status.md) ·
 [Enterprise integration](https://github.com/tc3oliver/piship/blob/main/docs/enterprise-integration.md)
 
