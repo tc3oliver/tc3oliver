@@ -64,7 +64,9 @@ what inference optimizations cost later requests, and on what actually limits de
 Qwen4-35B-A3B on Apple silicon, holding the hyper-connection projections (0.6% of the weights)
 at 8-bit kept them on oMLX's fused kernels and made a 3.5-bit build decode 16.1–18.9% faster
 (MTP off); a fused routed-decode path made the Hadamard-rotated 4-bit build 8.8–10.9% faster
-(MTP off). Both are proposed upstream as oMLX #6000 and #5998. Earlier threads: a sparse
+(MTP off). Both are proposed upstream as oMLX #6000 and #5998.
+Qwen4 replaced a dense 27B as my local production model: on cold-cache 1K–64K prompts it reaches
+the first token about 6–7× sooner than the 27B with exact prefill. Earlier threads: a sparse
 prefill that stops the reusable prefix growing, and speculative decoding where verify cost
 matters more than acceptance rate.
 [Case study](https://meowcoder.com/en/work/llm-inference-systems/) ·
