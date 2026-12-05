@@ -83,7 +83,7 @@ LoRA on the encoder, a larger reader and streaming.
 the agent loop and tools; PiShip adds OIDC login, short-lived credentials for an internal LLM
 gateway, policy, MCP rules and a sandbox. If a required sandbox can't start, the command doesn't
 run. Pre-release; every release archive is attested and built twice to check that the
-payloads match. TypeScript.
+payloads match. Written in TypeScript.
 [Status](https://github.com/tc3oliver/piship/blob/main/docs/status.md) ·
 [Enterprise integration](https://github.com/tc3oliver/piship/blob/main/docs/enterprise-integration.md)
 
