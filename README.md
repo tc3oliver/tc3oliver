@@ -109,7 +109,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 ## All upstream pull requests
 
 <!-- OSS-AUTO:START -->
-57 pull requests to projects I don't maintain: 42 merged · 15 open.
+57 pull requests to projects I don't maintain: 45 merged · 12 open.
 
 **Apple coremltools** (1 open)
 
@@ -119,8 +119,11 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 
 - ✓ [#4615](https://github.com/ml-explore/mlx/pull/4615) Fix lost rank output in the distributed launcher
 
-**oMLX** (7 merged · 6 open)
+**oMLX** (10 merged · 3 open)
 
+- ✓ [#6000](https://github.com/jundot/omlx/pull/6000) fix(oq): pin Qwen4 hyper-connection projections to a fused-kernel width
+- ✓ [#5930](https://github.com/jundot/omlx/pull/5930) fix(oq): pass trust\_remote\_code to the streamed oQe refine tokenizer load
+- ✓ [#6013](https://github.com/jundot/omlx/pull/6013) fix(admin): reject model load while unload is pending
 - ✓ [#4822](https://github.com/jundot/omlx/pull/4822) fix(unlimited-ocr): don't add a second &lt;image&gt; to a prompt that has one
 - ✓ [#4035](https://github.com/jundot/omlx/pull/4035) fix(scheduler): clear SpecPrefill state after failures and cache rejects
 - ✓ [#3685](https://github.com/jundot/omlx/pull/3685) fix(attention): keep SDPA256 prefill on the bounded route
@@ -128,10 +131,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [#3840](https://github.com/jundot/omlx/pull/3840) fix(specprefill): derive draft cache position from attention layers
 - ✓ [#3746](https://github.com/jundot/omlx/pull/3746) fix(ane): avoid impossible sequence-length guidance below the ANE minimum
 - ✓ [#3664](https://github.com/jundot/omlx/pull/3664) fix(responses): route namespace tool groups through to the model and back
-- ○ [#6013](https://github.com/jundot/omlx/pull/6013) fix(admin): reject model load while unload is pending
-- ○ [#6000](https://github.com/jundot/omlx/pull/6000) fix(oq): pin Qwen4 hyper-connection projections to a fused-kernel width
 - ○ [#5998](https://github.com/jundot/omlx/pull/5998) perf(qwen35-moe): fused one-token and verify-window experts for grouped oQh
-- ○ [#5930](https://github.com/jundot/omlx/pull/5930) fix(oq): pass trust\_remote\_code to the streamed oQe refine tokenizer load
 - ○ [#4461](https://github.com/jundot/omlx/pull/4461) fix(specprefill): keep manual\_rope output in the input dtype
 - ○ [#3756](https://github.com/jundot/omlx/pull/3756) fix(specprefill): preserve the full static system/tool prefix
 
