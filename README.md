@@ -109,7 +109,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 ## All upstream pull requests
 
 <!-- OSS-AUTO:START -->
-57 pull requests to projects I don't maintain: 45 merged · 12 open.
+60 pull requests to projects I don't maintain: 45 merged · 15 open.
 
 **Apple coremltools** (1 open)
 
@@ -135,7 +135,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ○ [#4461](https://github.com/jundot/omlx/pull/4461) fix(specprefill): keep manual\_rope output in the input dtype
 - ○ [#3756](https://github.com/jundot/omlx/pull/3756) fix(specprefill): preserve the full static system/tool prefix
 
-**Other projects** (34 merged · 8 open)
+**Other projects** (34 merged · 11 open)
 
 - ✓ [vllm-project/vllm#66485](https://github.com/vllm-project/vllm/pull/66485) \[ROCm\]\[Perf\] Use 64 split-KV segments for small decode batches on gfx942
 - ✓ [vllm-project/vllm#66484](https://github.com/vllm-project/vllm/pull/66484) \[ROCm\]\[Perf\] Tune MXFP4 MoE tiles on gfx942
@@ -171,6 +171,9 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [eiei114/pi-model-fallback#64](https://github.com/eiei114/pi-model-fallback/pull/64) fix(error-status): parse "Error: &lt;status&gt;" with no colon after the status
 - ✓ [DrJuChunKoO/TransPal-gemini-transcriber#1](https://github.com/DrJuChunKoO/TransPal-gemini-transcriber/pull/1) feat: add resume-from-interruption support for long audio transcriptions
 - ✓ [Baseflow/screenrecorder#9](https://github.com/Baseflow/screenrecorder/pull/9) fix: fix the black background
+- ○ [vllm-project/vllm#72433](https://github.com/vllm-project/vllm/pull/72433) \[ROCm\]\[Perf\]\[Qwen4Exp\] Add tuned FP8 MoE config for MI300X (draft)
+- ○ [vllm-project/vllm#72424](https://github.com/vllm-project/vllm/pull/72424) \[ROCm\]\[Benchmark\] Skip num\_warps=1 large-tile configs in MoE tuning (draft)
+- ○ [vllm-project/vllm#72420](https://github.com/vllm-project/vllm/pull/72420) \[ROCm\]\[Perf\] gfx942: bf16 wvSplitK YTILE 1 tile and 6-8 rows (draft)
 - ○ [vllm-project/vllm#63746](https://github.com/vllm-project/vllm/pull/63746) \[Perf\]\[Attention\] Larger prefill Q tile for Triton unified attention on sm80/sm89
 - ○ [Neywa-Labs/mlx-vlm#2596](https://github.com/Neywa-Labs/mlx-vlm/pull/2596) Compile Flint expert routing
 - ○ [ml-explore/mlx-lm#2006](https://github.com/ml-explore/mlx-lm/pull/2006) Skip fully masked key tiles in Flint sliding-window prefill
