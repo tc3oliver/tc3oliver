@@ -111,7 +111,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 ## All upstream pull requests
 
 <!-- OSS-AUTO:START -->
-62 pull requests to projects I don't maintain: 45 merged · 17 open.
+64 pull requests to projects I don't maintain: 45 merged · 19 open.
 
 **Apple coremltools** (1 open)
 
@@ -121,7 +121,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 
 - ✓ [#4615](https://github.com/ml-explore/mlx/pull/4615) Fix lost rank output in the distributed launcher
 
-**oMLX** (10 merged · 3 open)
+**oMLX** (10 merged · 5 open)
 
 - ✓ [#6000](https://github.com/jundot/omlx/pull/6000) fix(oq): pin Qwen4 hyper-connection projections to a fused-kernel width
 - ✓ [#5930](https://github.com/jundot/omlx/pull/5930) fix(oq): pass trust\_remote\_code to the streamed oQe refine tokenizer load
@@ -133,6 +133,8 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [#3840](https://github.com/jundot/omlx/pull/3840) fix(specprefill): derive draft cache position from attention layers
 - ✓ [#3746](https://github.com/jundot/omlx/pull/3746) fix(ane): avoid impossible sequence-length guidance below the ANE minimum
 - ✓ [#3664](https://github.com/jundot/omlx/pull/3664) fix(responses): route namespace tool groups through to the model and back
+- ○ [#6377](https://github.com/jundot/omlx/pull/6377) perf(scheduler): reuse in-flight prefill prefixes
+- ○ [#6376](https://github.com/jundot/omlx/pull/6376) fix(qwen4): drop stale decode pads after the batch rows change
 - ○ [#5998](https://github.com/jundot/omlx/pull/5998) perf(qwen35-moe): fused one-token and verify-window experts for grouped oQh
 - ○ [#4461](https://github.com/jundot/omlx/pull/4461) fix(specprefill): keep manual\_rope output in the input dtype
 - ○ [#3756](https://github.com/jundot/omlx/pull/3756) fix(specprefill): preserve the full static system/tool prefix
