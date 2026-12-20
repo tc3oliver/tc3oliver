@@ -111,7 +111,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 ## All upstream pull requests
 
 <!-- OSS-AUTO:START -->
-62 pull requests to projects I don't maintain: 45 merged · 17 open.
+63 pull requests to projects I don't maintain: 45 merged · 18 open.
 
 **Apple coremltools** (1 open)
 
@@ -137,7 +137,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ○ [#4461](https://github.com/jundot/omlx/pull/4461) fix(specprefill): keep manual\_rope output in the input dtype
 - ○ [#3756](https://github.com/jundot/omlx/pull/3756) fix(specprefill): preserve the full static system/tool prefix
 
-**Other projects** (34 merged · 13 open)
+**Other projects** (34 merged · 14 open)
 
 - ✓ [vllm-project/vllm#66485](https://github.com/vllm-project/vllm/pull/66485) \[ROCm\]\[Perf\] Use 64 split-KV segments for small decode batches on gfx942
 - ✓ [vllm-project/vllm#66484](https://github.com/vllm-project/vllm/pull/66484) \[ROCm\]\[Perf\] Tune MXFP4 MoE tiles on gfx942
@@ -173,6 +173,7 @@ and [償還 reusable state 的債](https://meowcoder.com/study/260921-canonical-
 - ✓ [eiei114/pi-model-fallback#64](https://github.com/eiei114/pi-model-fallback/pull/64) fix(error-status): parse "Error: &lt;status&gt;" with no colon after the status
 - ✓ [DrJuChunKoO/TransPal-gemini-transcriber#1](https://github.com/DrJuChunKoO/TransPal-gemini-transcriber/pull/1) feat: add resume-from-interruption support for long audio transcriptions
 - ✓ [Baseflow/screenrecorder#9](https://github.com/Baseflow/screenrecorder/pull/9) fix: fix the black background
+- ○ [vllm-project/vllm#75805](https://github.com/vllm-project/vllm/pull/75805) \[Perf\]\[MoE\] Add A100-SXM4-40GB BF16 fused MoE configs for five shapes
 - ○ [ROCm/aiter#9419](https://github.com/ROCm/aiter/pull/9419) \[FlyDSL\] \[QSA\] Add a 304-CU MI300X entry to the sparse prefill calibration (draft)
 - ○ [ROCm/aiter#9384](https://github.com/ROCm/aiter/pull/9384) \[FlyDSL\] QSA sparse prefill: head-major packed K/V for HK&gt;1 on gfx942 (draft)
 - ○ [ROCm/aiter#9383](https://github.com/ROCm/aiter/pull/9383) perf(moe): skip gfx942 block-scale stage-1 split-K above one padded token
